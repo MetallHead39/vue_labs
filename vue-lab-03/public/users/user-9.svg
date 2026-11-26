@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="60" fill="#65A30D" />
+  <circle cx="60" cy="60" r="54" fill="none" stroke="white" stroke-width="2" stroke-opacity="0.3" />
+  <text x="50%" y="54%" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="white" dominant-baseline="middle" text-anchor="middle">HM</text>
+</svg>
